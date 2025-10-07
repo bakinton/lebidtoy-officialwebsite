@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  background-position: center;
+  background-size: cover;
+  color: white;
+}
+
+h1, h2 {
+  color: #0d47a1; /* Blue branding */
+}
+
+footer {
+  background: #0d47a1;
+}
+
+.text-gold {
+  color: #b69c09 !important; /* Bright gold */
+  font-weight: bold !important; /* Bold text */
+}
+/*new*/
+.about-section {
+  position: relative;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.about-section h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+
